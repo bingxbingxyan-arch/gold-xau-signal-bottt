@@ -1,1 +1,0 @@
-# gold-xau-signal-bottt
